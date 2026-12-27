@@ -102,7 +102,7 @@ void displayOledInit() {
 
     if (!gDisplay.begin(SSD1306_SWITCHCAPVCC, OLED_I2C_ADDR)) {
         gOledReady = false;
-        Serial.println(F("[OLED] Canh bao: Khong tim thay man hinh SSD1306 (0x3C)"));
+        Serial.println(F("[OLED] Canh bao: Khong ket noi voi mang hinh"));
         return;
     }
 
@@ -117,7 +117,7 @@ void displayOledInit() {
     gDisplay.display();
 
     gLastRefreshMs = millis();
-    Serial.println(F("[OLED] Khoi tao man hinh SSD1306 128x64 thanh cong"));
+    Serial.println(F("[OLED] Khoi tao man hinh"));
 }
 
 void displayOledUpdate(const DisplayData& data, bool forceRefresh) {
